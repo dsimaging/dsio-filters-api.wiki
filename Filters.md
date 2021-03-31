@@ -1,0 +1,1 @@
+Applies filters to image resources.
