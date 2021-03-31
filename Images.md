@@ -1,0 +1,1 @@
+Manages image resources for processing.
