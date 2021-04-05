@@ -1,4 +1,4 @@
-Manages image resources for processing.
+This page is concerned with managing image resources for processing.
 
 ## Upload New Image Resource for Processing <a name="Upload New Image Resource for Processing"></a>
 
