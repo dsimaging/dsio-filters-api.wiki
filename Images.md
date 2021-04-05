@@ -6,7 +6,7 @@ This page is concerned with managing image resources for processing.
 POST/images
 ```
 
-This method creates a new image by uploading a 16-bit grayscale PNG image file..
+This method creates a new image by uploading a 16-bit grayscale PNG image file.
 
 ### Authorization
 
