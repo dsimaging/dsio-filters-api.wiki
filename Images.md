@@ -28,12 +28,12 @@ Response schema: application/json
 
 #### Body
 
-| Name                       | Type       | Description                                                                    |
-| --------                      | --------    | ------------------------------------------------------------------- |
-| `id`                            | string      | The resource id associated with the image                       |
-| `mediaType`               | string      | The media type describing the format of the image data   |
-| `url          `                 | string      | The Url where the media resource can be downloaded.    |
-| `modalitySession`        | object   <a href="#modalitySession">(modalitySession)</a>   | Optional object that when present indicates that the resource belongs to a session created with the Modality API.             |
+| Name              | Type        | Description                                                         |
+| --------          | --------    | ------------------------------------------------------------------- |
+| `id`              | string      | The resource id associated with the image                       |
+| `mediaType`       | string      | The media type describing the format of the image data   |
+| `url          `   | string      | The Url where the media resource can be downloaded.    |
+| `modalitySession` | object   <a href="#modalitySession">(modalitySession)</a>   | Optional object that when present indicates that the resource belongs to a session created with the Modality API.             |
 
 #### Example
 
@@ -54,9 +54,9 @@ To reduce the repetition of long descriptions in the documentation, complex obje
 
 ### <a name="modalitySession"></a> modalitySession 
 
-| Name                | Type        | Description                                       |
-| --------               | --------      | ---------------------------------------       |
-| `sessionId`          | string        | Id of modality session.                       |
-| `imageId`            | string        | Id of the image acquired by modality   |
+| Name             | Type        | Description                                   |
+| --------         | --------    | ---------------------------------------       |
+| `sessionId`      | string      | Id of modality session.                       |
+| `imageId`        | string      | Id of the image acquired by modality   |
 
 Back to <a href="#Upload New Image Resource for Processing">Upload New Image Resource for Processing</a>
