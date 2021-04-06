@@ -49,6 +49,75 @@ Response schema: application/json
 }
 ```
 
+## Create Image Resource from Modality Session <a name="Create Image Resource from Modality Session"></a>
+
+```
+POST/images/modality
+```
+
+This method creates a new image resource by referencing an image captured in a current modality session.
+
+### Authorization
+
+`BasicAuth`
+
+### Path Parameter
+
+No parameters
+
+### Request
+
+Request body schema: application/json
+
+#### Body
+
+| Name               | Type        | Description                                             |
+| --------              | --------    | --------------------                                      |
+| `sessionId`         | string      | Id of the modality session                         |
+| `imageId`           | string      | Id of the image acquired by the modality   |
+
+#### Example
+
+```
+{
+  "sessionId": "451f7e06-5827-4c99-b6fb-b9c330ca922c",
+  "imageId": "39db323b-198d-4219-b79e-ca918cde5be5"
+}
+```
+
+### Responses
+
+201 Image resource created
+
+400 Bad input parameter
+
+404 Modality session or image not found
+
+Response schema: application/json
+
+#### Body
+
+| Name                       | Type       | Description                                                                    |
+| --------                      | --------    | ------------------------------------------------------------------- |
+| `id`                            | string      | The resource id associated with the image                       |
+| `mediaType`               | string      | The media type describing the format of the image data   |
+| `url          `                 | string      | The Url where the media resource can be downloaded.    |
+| `modalitySession`        | object   <a href="#modalitySession">(modalitySession)</a>   | Optional object that when present indicates that the resource belongs to a session created with the Modality API.             |
+
+#### Example
+
+```
+{
+"id": "160c98f9-d188-4118-94c4-697161fd5caf",
+"mediaType": "image/png",
+"url": "https://example.com/images/160c98f9-d188-4118-94c4-697161fd5caf/file.png",
+"modalitySession": {
+    "sessionId": "451f7e06-5827-4c99-b6fb-b9c330ca922c",
+    "imageId": "39db323b-198d-4219-b79e-ca918cde5be5"
+  }
+}
+```
+
 ## Models
 To reduce the repetition of long descriptions in the documentation, complex objects are collected in this section. 
 
@@ -59,4 +128,4 @@ To reduce the repetition of long descriptions in the documentation, complex obje
 | `sessionId`      | string      | Id of modality session.                       |
 | `imageId`        | string      | Id of the image acquired by modality   |
 
-Back to <a href="#Upload New Image Resource for Processing">Upload New Image Resource for Processing</a>
+Back to <a href="#Upload New Image Resource for Processing">Upload New Image Resource for Processing</a> or <a href="#Create Image Resource from Modality Session">Create Image Resource from Modality Session</a>
