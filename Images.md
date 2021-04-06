@@ -1,6 +1,6 @@
 This page is concerned with managing image resources for processing.
 
-## Upload New Image Resource for Processing <a name="Upload New Image Resource for Processing"></a>
+## Upload New Image Resource for Processing <a name="Upload-New-Image-Resource-for-Processing"></a>
 
 ```
 POST/images
@@ -128,4 +128,4 @@ To reduce the repetition of long descriptions in the documentation, complex obje
 | `sessionId`      | string      | Id of modality session.                       |
 | `imageId`        | string      | Id of the image acquired by modality   |
 
-Back to <a href="#Upload New Image Resource for Processing">Upload New Image Resource for Processing</a> or <a href="#Create Image Resource from Modality Session">Create Image Resource from Modality Session</a>
+Back to <a href="#Upload-New-Image-Resource-for-Processing">Upload New Image Resource for Processing</a> or <a href="#Create Image Resource from Modality Session">Create Image Resource from Modality Session</a>
