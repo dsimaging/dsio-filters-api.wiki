@@ -125,7 +125,7 @@ Response schema: application/json
 ## Get Image Resource <a name="Get-Image-Resource"></a>
 
 ```
-GET/images {id}
+GET/images/{id}
 ```
 
 This method retrieves an image resource.
