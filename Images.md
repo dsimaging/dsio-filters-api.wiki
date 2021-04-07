@@ -171,6 +171,30 @@ Response schema: application/json
 }
 ```
 
+## Deletes Image Resource 
+
+```
+DELETE/images/{id}
+```
+
+This method deletes an image resource from the filters service. This image will no longer be available for processing.
+
+### Authorization
+
+`BasicAuth`
+
+### Path Parameter
+
+| Parameter      | Type        |  Required?       | Description                                       |
+| --------            | --------     | -------------       | --------------------------                       |
+| `id`                  | string       |  Yes                 | Id of the image resource to delete     |
+
+### Responses
+
+204 Successfully deleted resource
+
+404 Image resource not found
+
 ## Models
 To reduce the repetition of long descriptions in the documentation, complex objects are collected in this section. 
 
