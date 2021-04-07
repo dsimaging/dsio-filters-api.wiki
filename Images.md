@@ -171,7 +171,7 @@ Response schema: application/json
 }
 ```
 
-## Deletes Image Resource 
+## Delete Image Resource 
 
 ```
 DELETE/images/{id}
