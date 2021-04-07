@@ -118,7 +118,7 @@ Response schema: application/json
 }
 ```
 
-## Gets Image Resource <a name="Gets-Image-Resource"></a>
+## Get Image Resource <a name="Get-Image-Resource"></a>
 
 ```
 POST/images/modality
@@ -177,4 +177,4 @@ To reduce the repetition of long descriptions in the documentation, complex obje
 | `sessionId`      | string      | Id of modality session.                       |
 | `imageId`        | string      | Id of the image acquired by modality   |
 
-Back to <a href="#Upload-New-Image-Resource-for-Processing">Upload New Image Resource for Processing</a> or <a href="#Create-Image-Resource-from-Modality-Session">Create Image Resource from Modality Session</a> or <a href="#Gets-Image-Resource">Gets Image Resource</a>
+Back to <a href="#Upload-New-Image-Resource-for-Processing">Upload New Image Resource for Processing</a> or <a href="#Create-Image-Resource-from-Modality-Session">Create Image Resource from Modality Session</a> or <a href="#Get-Image-Resource">Get Image Resource</a>
