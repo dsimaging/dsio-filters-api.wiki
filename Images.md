@@ -71,10 +71,10 @@ Request body schema: application/json
 
 #### Body
 
-| Name               | Type        | Description                                             |
-| --------              | --------    | --------------------                                      |
-| `sessionId`         | string      | Id of the modality session                         |
-| `imageId`           | string      | Id of the image acquired by the modality   |
+| Name               | Type        | Description                                |
+| --------           | --------    | --------------------                       |
+| `sessionId`        | string      | Id of the modality session                 |
+| `imageId`          | string      | Id of the image acquired by the modality   |
 
 #### Example
 
@@ -118,6 +118,55 @@ Response schema: application/json
 }
 ```
 
+## Gets Image Resource <a name="Gets-Image-Resource"></a>
+
+```
+POST/images/modality
+```
+
+This method retrieves an image resource.
+
+### Authorization
+
+`BasicAuth`
+
+### Path Parameter
+
+| Parameter      | Type        |  Required?       | Description                                       |
+| --------            | --------     | -------------       | --------------------------                       |
+| `id`                  | string       |  Yes                 | Id of the image resource to delete     |
+
+### Responses
+
+200 Success
+
+404 Image resource not found
+
+Response schema: application/json
+
+#### Body
+
+| Name                       | Type       | Description                                                                    |
+| --------                      | --------    | ------------------------------------------------------------------- |
+| `id`                            | string      | The resource id associated with the image                       |
+| `mediaType`               | string      | The media type describing the format of the image data   |
+| `url          `                 | string      | The Url where the media resource can be downloaded.    |
+| `modalitySession`        | object   <a href="#modalitySession">(modalitySession)</a>   | Optional object that when present indicates that the resource belongs to a session created with the Modality API.             |
+
+#### Example
+
+```
+{
+"id": "160c98f9-d188-4118-94c4-697161fd5caf",
+"mediaType": "image/png",
+"url": "https://example.com/images/160c98f9-d188-4118-94c4-697161fd5caf/file.png",
+"modalitySession": {
+    "sessionId": "451f7e06-5827-4c99-b6fb-b9c330ca922c",
+    "imageId": "39db323b-198d-4219-b79e-ca918cde5be5"
+  }
+}
+```
+
 ## Models
 To reduce the repetition of long descriptions in the documentation, complex objects are collected in this section. 
 
@@ -128,4 +177,4 @@ To reduce the repetition of long descriptions in the documentation, complex obje
 | `sessionId`      | string      | Id of modality session.                       |
 | `imageId`        | string      | Id of the image acquired by modality   |
 
-Back to <a href="#Upload-New-Image-Resource-for-Processing">Upload New Image Resource for Processing</a> or <a href="#Create-Image-Resource-from-Modality-Session">Create Image Resource from Modality Session</a>
+Back to <a href="#Upload-New-Image-Resource-for-Processing">Upload New Image Resource for Processing</a> or <a href="#Create-Image-Resource-from-Modality-Session">Create Image Resource from Modality Session</a> or <a href="#Gets-Image-Resource">Gets Image Resource</a>
