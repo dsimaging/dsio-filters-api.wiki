@@ -110,15 +110,13 @@ To reduce the repetition of long descriptions in the documentation, complex obje
 
 ### <a name="LutInfo"></a> LutInfo 
 
-| Name                | Type        | Description                                       |
-| --------               | --------      | ---------------------------------------       |
-|| Name               | Type                        | Description                                                                     |
-| --------              | --------                      | --------------------                                                            |
-| `gamma`            | number (double)      | Gamma value used in map                                               |
-| `slope`                | number (double)     | Slope value used in map                                                   |
-| `offset`               | number (double)     | Offset value used in map                                                  |
-| `totalGrays`         | number (integer)    | Total number of gray values in original (unmapped) image   |
-| `minimumGray`    | number (integer)    | Minimum gray value in original (unmapped) image              |
-| `maximumGray`   | number (integer)    | Maximum gray value in original (unmapped) image             |
+| Name               | Type                        | Description                                                                     |
+| --------           | --------                    | --------------------                                                            |
+| `gamma`            | number (double)     | Gamma value used in map                                               |
+| `slope`            | number (double)     | Slope value used in map                                                   |
+| `offset`           | number (double)     | Offset value used in map                                                  |
+| `totalGrays`       | number (integer)    | Total number of gray values in original (unmapped) image   |
+| `minimumGray`      | number (integer)    | Minimum gray value in original (unmapped) image              |
+| `maximumGray`      | number (integer)    | Maximum gray value in original (unmapped) image             |
 
 Back to <a href="#Unmap-Image">Unmap Image</a> or <a href="#Apply-Select-Filter">Apply Select Filter</a> 
