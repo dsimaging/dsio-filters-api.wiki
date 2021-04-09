@@ -37,7 +37,7 @@ Response schema: application/json
 | `id`              | string      | The resource id associated with the image                       |
 | `mediaType`       | string      | The media type describing the format of the image data   |
 | `url          `   | string      | The Url where the media resource can be downloaded.    |
-| `modalitySession` | object   <a href="#modalitySession">(modalitySession)</a>   | Optional object that when present indicates that the resource belongs to a session created with the Modality API.             |
+| `modalitySession` | object   <a href="#modalitySession">(modalitySession)</a>   | Optional object that, when present, indicates that the resource belongs to a session created with the Modality API.             |
 
 #### Example
 
@@ -136,9 +136,9 @@ This method retrieves an image resource.
 
 ### Path Parameter
 
-| Parameter      | Type        |  Required?       | Description                                       |
-| --------            | --------     | -------------       | --------------------------                       |
-| `id`                  | string       |  Yes                 | Id of the image resource to delete     |
+| Parameter      | Type         |  Required?       | Description                            |
+| --------       | --------     | -------------    | --------------------------             |
+| `id`           | string       |  Yes             | Id of the image resource to delete     |
 
 ### Responses
 
@@ -150,11 +150,11 @@ Response schema: application/json
 
 #### Body
 
-| Name                       | Type       | Description                                                                    |
-| --------                      | --------    | ------------------------------------------------------------------- |
-| `id`                            | string      | The resource id associated with the image                       |
-| `mediaType`               | string      | The media type describing the format of the image data   |
-| `url          `                 | string      | The Url where the media resource can be downloaded.    |
+| Name                     | Type        | Description                                                                    |
+| --------                 | --------    | ------------------------------------------------------------------- |
+| `id`                     | string      | The resource id associated with the image                       |
+| `mediaType`              | string      | The media type describing the format of the image data   |
+| `url          `          | string      | The Url where the media resource can be downloaded.    |
 | `modalitySession`        | object   <a href="#modalitySession">(modalitySession)</a>   | Optional object that when present indicates that the resource belongs to a session created with the Modality API.             |
 
 #### Example
@@ -185,9 +185,9 @@ This method deletes an image resource from the filters service. This image will 
 
 ### Path Parameter
 
-| Parameter      | Type        |  Required?       | Description                                       |
-| --------            | --------     | -------------       | --------------------------                       |
-| `id`                  | string       |  Yes                 | Id of the image resource to delete     |
+| Parameter      | Type         |  Required?       | Description                            |
+| --------       | --------     | -------------    | --------------------------             |
+| `id`           | string       |  Yes             | Id of the image resource to delete     |
 
 ### Responses
 
