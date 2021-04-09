@@ -84,7 +84,7 @@ Request body schema: application/json
 
 | Name                 | Type        | Description              |
 | --------             | --------    | --------------------     |
-| `enhancementMode`    | string	     | The Select enhancement mode. Enum: <ul> <li>none <li>smooth <li>edgeLow <li>edgeHigh <li>edgePro  </ul>    |
+| `enhancementMode`    | string	     | The Select enhancement mode. Enum: <ul> <li>`none` <li>`smooth` <li>`edgeLow` <li>`edgeHigh` <li>`edgePro`  </ul>    |
 | `lutInfo`            | object <a href="#LutInfo">(LutInfo)</a> | Describes the lookup table (LUT) mapping applied to an image   |
 
 
