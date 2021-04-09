@@ -1,6 +1,6 @@
 Applies filters to image resources.
 
-## Unmap Image
+## Unmap Image <a name="Unmap-Image"></a>
 
 ```
 POST/images/{id}/filters/unmap
@@ -28,7 +28,7 @@ This method removes the gamma map, described by LutInfo, that was applied to the
 
 ### Request
 
-The LutInfo describing the mapping that was applied to the image resource.
+The <a href="#LutInfo">(LutInfo)</a> describing the mapping that was applied to the image resource.
 
 Request body schema: application/json
 
@@ -56,3 +56,78 @@ Request body schema: application/json
 }
 
 ```
+
+## Apply Select Filter <a name="Apply-Select-Filter"></a>
+
+```
+POST/images/{id}/filters/select
+```
+
+This method applies the Select Filter to the specified image resource and returns the filtered image. This filter is optimized for images acquired from Xios XG Select and Schick (CDR) Elite sensors..
+
+### Authorization
+
+`BasicAuth`
+
+### Path Parameter
+
+| Parameter      | Type        |  Required?      | Description                                        |
+| --------           | --------      | -------------      | --------------------------                        |
+| `id`                 | string        |  Yes                | Id of the image resource to process    |
+
+### Responses
+
+200 Success
+
+400 Supplied SelectFilter contains invalid parameters
+
+404 Image resource not found
+
+### Request
+
+The parameters used to process the image
+
+Request body schema: application/json
+
+#### Body
+
+| Name                 | Type        | Description              |
+| --------             | --------    | --------------------     |
+| `enhancementMode`    | string	     | The Select enhancement mode. Enum: <ul> <li>none <li>smooth <li>edgeLow <li>edgeHigh <li>edgePro  </ul>    |
+| `lutInfo`            | object <a href="#LutInfo">(LutInfo)</a> | Describes the lookup table (LUT) mapping applied to an image   |
+
+
+#### Example
+
+```
+{
+ "enhancementMode": "edgePro",
+ "lutInfo": {
+    "gamma": 2.3,
+    "slope": 65535,
+    "offset": 0,
+    "totalGrays": 4096,
+    "minimumGray": 3612,
+    "maximumGray": 418
+  }
+}
+
+```
+
+## Models
+To reduce the repetition of long descriptions in the documentation, complex objects are collected in this section. 
+
+### <a name="LutInfo"></a> LutInfo 
+
+| Name                | Type        | Description                                       |
+| --------               | --------      | ---------------------------------------       |
+|| Name               | Type                        | Description                                                                     |
+| --------              | --------                      | --------------------                                                            |
+| `gamma`            | number (double)      | Gamma value used in map                                               |
+| `slope`                | number (double)     | Slope value used in map                                                   |
+| `offset`               | number (double)     | Offset value used in map                                                  |
+| `totalGrays`         | number (integer)    | Total number of gray values in original (unmapped) image   |
+| `minimumGray`    | number (integer)    | Minimum gray value in original (unmapped) image              |
+| `maximumGray`   | number (integer)    | Maximum gray value in original (unmapped) image             |
+
+Back to <a href="#Unmap-Image">Unmap Image</a> or <a href="#Apply-Select-Filter">Apply Select Filter</a> 
