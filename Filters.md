@@ -28,20 +28,11 @@ This method removes the gamma map, described by LutInfo, that was applied to the
 
 ### Request
 
-The <a href="#LutInfo">(LutInfo)</a> describing the mapping that was applied to the image resource.
-
 Request body schema: application/json
 
 #### Body
 
-| Name               | Type                        | Description                                                                     |
-| --------           | --------                    | --------------------                                                            |
-| `gamma`            | number (double)      | Gamma value used in map                                   |
-| `slope`            | number (double)     | Slope value used in map                                    |
-| `offset`           | number (double)     | Offset value used in map                                   |
-| `totalGrays`       | number (integer)    | Total number of gray values in original (unmapped) image   |
-| `minimumGray`      | number (integer)    | Minimum gray value in original (unmapped) image            |
-| `maximumGray`      | number (integer)    | Maximum gray value in original (unmapped) image            |
+The <a href="#LutInfo">(LutInfo)</a> describing the mapping that was applied to the image resource.
 
 #### Example
 
