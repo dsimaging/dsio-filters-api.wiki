@@ -53,10 +53,10 @@ Additional information is supplied in the Body section.
 
 ### Path Parameters
 
-Some methods require path parameters. A common path parameter for images methods is the `sessionId`, which is part of the endpoint needed for actions such as retrieving information about an image acquisition session:
+Some methods require path parameters. A common path parameter for images methods is the `id`, which is part of the endpoint needed for actions such as retrieving an image resource:
 
-`(GET /acquisition/{sessionId})`
+`(GET /images/{id})`
 
-In another example, a `sessionId` and an `imageId` are both required parameters when requesting detailed information about a particular image in the current acquisition session:
+In another example, the `id` and the `filters/unmap` parameter are both required to remove mapping and return the image to its original state:
 
-`(GET /acquisition/{sensorId}/images/{imageId})`
+`(POST /images/{id}/images/filters/unmap)`
