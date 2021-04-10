@@ -45,9 +45,9 @@ This section contains a list of authorization methods that support and validate 
 
 Several methods include a request body, sometimes referred to as a payload, as an object in the form of JSON data. The following methods include a request body:
 
-1. `POST` – Create Acquisition Session
-2. `PUT` – Update Acquisition Session
-3. `PUT` – Update Acquisition Information.
+1. `POST` – References an image in the current modality session
+2. `POST` – Describes the mapping applied to the image resource
+3. `POST` – Describes the parameters used to process the image.
 
 Additional information is supplied in the Body section.
 
