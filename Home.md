@@ -10,4 +10,4 @@ Use of the IO Filters API requires an API key and information regarding access t
 
 ## API
 
-The API itself consists of two sections, [Images](Images) and [Filters](Filters), and all API calls can be found in either of these two areas. Images includes the methods for managing image resources. Filters includes the methods for applying filters to image resources.
+The API itself consists of two sections, [Images](https://github.com/dsimaging/dsio-filters-api/wiki/Images) and [Filters](https://github.com/dsimaging/dsio-filters-api/wiki/Filters), and all API calls can be found in either of these two areas. Images includes the methods for managing image resources. Filters includes the methods for applying filters to image resources.
