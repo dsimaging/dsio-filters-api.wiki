@@ -138,7 +138,7 @@ This method retrieves an image resource.
 
 | Parameter      | Type         |  Required?       | Description                            |
 | --------       | --------     | -------------    | --------------------------             |
-| `id`           | string       |  Yes             | Id of the image resource to delete     |
+| `id`           | string       |  Yes             | Id of the image resource to retrieve   |
 
 ### Responses
 
