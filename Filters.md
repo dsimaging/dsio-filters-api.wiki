@@ -166,6 +166,65 @@ Request body schema: application/json
 
 ```
 
+## Apply AE Filter <a name="Apply-AE-Filter"></a>
+
+```
+POST/images/{id}/filters/ae
+```
+
+This method applies the AE Filter to the specified image resource and returns the filtered image. This filter is optimized for images acquired from Xios AE and Schick AE sensors.
+
+### Authorization
+
+`BasicAuth`
+
+### Path Parameter
+
+| Parameter      | Type          |  Required?          | Description                                        |
+| --------       | --------      | -------------       | --------------------------                        |
+| `id`           | string        |  Yes                | Id of the image resource to process    |
+
+### Responses
+
+200 Success
+
+400 Supplied SelectFilter contains invalid parameters
+
+404 Image resource not found
+
+### Request
+
+The parameters used to process the image
+
+Request body schema: application/json
+
+#### Body
+
+| Name                                 | Type                                                  | Description              |
+| --------                                | --------                                               | --------------------      |
+| `task`                                  | string	                                       | The task associated with the filter. Enum: <ul><li>general <li>endodontic <li>periodontic <li>restorative </ul>    |
+| `sharpness`                          | number (float)                                    | The sharpness to apply to the image expressed as a percentage in the range 0-100   |
+| `lutInfo`                               | object <a href="#LutInfo">(LutInfo)</a>      | Describes the lookup table (LUT) mapping applied to an image   |
+
+
+#### Example
+
+```
+{
+"task": "general",
+"sharpness": 70,
+"lutInfo": {
+  "gamma": 2.3,
+  "slope": 65535,
+  "offset": 0,
+  "totalGrays": 4096,
+  "minimumGray": 3612,
+  "maximumGray": 418
+  }
+}
+
+```
+
 ## Models
 To reduce the repetition of long descriptions in the documentation, complex objects are collected in this section. 
 
@@ -180,4 +239,4 @@ To reduce the repetition of long descriptions in the documentation, complex obje
 | `minimumGray`      | number (integer)    | Minimum gray value in original (unmapped) image              |
 | `maximumGray`      | number (integer)    | Maximum gray value in original (unmapped) image             |
 
-Back to <a href="#Unmap-Image">Unmap Image</a> or <a href="#Apply-Select-Filter">Apply Select Filter</a> or <a href="#Apply-Supreme-Filter">Apply Supreme Filter</a>
+Back to <a href="#Unmap-Image">Unmap Image</a> or <a href="#Apply-Select-Filter">Apply Select Filter</a> or <a href="#Apply-Supreme-Filter">Apply Supreme Filter</a> or <a href="#Apply-AE-Filter">Apply AE Filter</a>
