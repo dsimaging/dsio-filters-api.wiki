@@ -2,8 +2,8 @@ The Dentsply Sirona Intraoral Filters API is a RESTful API that can be used to m
 
 The API is separated into two functional categories: 
 
-1. [`Images`](Devices): includes the methods for managing image resources
-2. [`Filters`](Images): includes the methods for applying filters to image resources.
+1. [Images](https://github.com/dsimaging/dsio-filters-api/wiki/Images) : includes the methods for managing image resources
+2. [Filters](https://github.com/dsimaging/dsio-filters-api/wiki/Filters): includes the methods for applying filters to image resources.
 
 The API can be used as described in this documentation without the presence of Sidexis software.
 
@@ -19,7 +19,7 @@ The Dentsply Sirona Intraoral Modality API can be used with images from the foll
 
 Each API call described in the documentation is divided into several sections. Let's look at those more closely. 
 
-API calls are described on either the [`Images`](http://schickswlinux.schicknt.com/gitea/Sidexis/ds-io-filters-api-docs/wiki/Images) or the [`Filters`](http://schickswlinux.schicknt.com/gitea/Sidexis/ds-io-filters-api-docs/wiki/Filters) page of the documentation. If you are looking for methods that retrieve or upload intraoral images from compatible sensors, you will find them on the `Images` page. For methods that apply the custom filters themselves, these are described on the `Filters` page.
+API calls are described on either the [Images](https://github.com/dsimaging/dsio-filters-api/wiki/Images)  or the [Filters](https://github.com/dsimaging/dsio-filters-api/wiki/Filters) page of the documentation. If you are looking for methods that retrieve or upload intraoral images from compatible sensors, you will find them on the `Images` page. For methods that apply the custom filters themselves, these are described on the `Filters` page.
 
 ### Methods
 
