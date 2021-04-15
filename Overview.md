@@ -9,7 +9,7 @@ The API can be used as described in this documentation without the presence of S
 
 ## Typical Use Cases
 
-The Dentsply Sirona Intraoral Modality API can be used with images from the following sensors, including the following:
+The Dentsply Sirona Intraoral Modality API can be used with images from the following sensors, including:
 
 * 	Schick AE / Xios AE
 * 	Schick 33 / Xios XG Supreme
