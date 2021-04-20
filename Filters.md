@@ -54,7 +54,7 @@ The <a href="#LutInfo">(LutInfo)</a> describing the mapping that was applied to 
 POST/images/{id}/filters/select
 ```
 
-This method applies the Select Filter to the specified image resource and returns the filtered image. This filter is optimized for images acquired from Xios XG Select and Schick (CDR) Elite sensors..
+This method applies the Select Filter to the specified image resource and returns the filtered image. This filter is optimized for images acquired from Xios XG Select and Schick (CDR) Elite sensors.
 
 ### Authorization
 
