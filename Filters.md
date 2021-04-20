@@ -84,7 +84,7 @@ Request body schema: application/json
 
 | Name                 | Type        | Description              |
 | --------             | --------    | --------------------     |
-| `enhancementMode`    | string	     | The Select enhancement mode. Enum: <ul> <li>`none` <li>`smooth` <li>`edgeLow` <li>`edgeHigh` <li>`edgePro`  </ul>    |
+| `enhancementMode`    | string	     | The Select enhancement mode. Enum: <ul> <li>`none` <li>`smooth` -  similar to the General task in Schick 33 / Xios XG Supreme, but with less sharpness <li>`edgeLow` - similar to the General task in Schick 33 / Xios XG Supreme, but with medium sharpness <li>`edgeHigh` - similar to the General task in Schick 33 / Xios XG Supreme, but with high sharpness <li>`edgePro` - similar to Edge High but with more brightness and contrast </ul>    |
 | `lutInfo`            | object <a href="#LutInfo">(LutInfo)</a> | Describes the lookup table (LUT) mapping applied to an image   |
 
 
@@ -111,7 +111,7 @@ Request body schema: application/json
 POST/images/{id}/filters/supreme
 ```
 
-This method applies the Supreme Filter to the specified image resource and returns the filtered image. This filter is optimized for images acquired from Xios XG Supreme and Schick 33 sensors..
+This method applies the Supreme Filter to the specified image resource and returns the filtered image. This filter is optimized for images acquired from Xios XG Supreme and Schick 33 sensors.
 
 ### Authorization
 
@@ -141,7 +141,7 @@ Request body schema: application/json
 
 | Name                                 | Type               | Description              |
 | --------                             | --------           | --------------------      |
-| `task`                               | string	            | The task associated with the filter. Enum: <ul><li>general <li>endodontic <li>periodontic <li>restorative <li>hygiene  </ul>    |
+| `task`                               | string	            | The task associated with the filter. Enum: <ul><li>`general` - emphasis on general tooth and bone but without metal detection <li>`endodontic` - same as General but with metal detection <li>`periodontic` - similar to Endodontic but with more emphasis on soft tissue areas<li>`restorative` - more emphasis on areas and treatments related to dental restorations <li>`hygiene` - similar to General, but with a lighter overall tone</ul>    |
 | `binningMode`                      | string	            | The binning mode used when the image was acquired. Enum: <ul><li>binned2x2 <li>unbinned </ul>    |
 | `sharpness`                          | number (float)     | The sharpness to apply to the image expressed as a percentage in the range 0-100   |
 | `lutInfo`                            | object <a href="#LutInfo">(LutInfo)</a> | Describes the lookup table (LUT) mapping applied to an image  |
