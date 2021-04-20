@@ -84,7 +84,7 @@ Request body schema: application/json
 
 | Name                 | Type        | Description              |
 | --------             | --------    | --------------------     |
-| `enhancementMode`    | string	     | The Select enhancement mode. Enum: <ul> <li>`none` <li>`smooth` -  similar to `general` in <a href="#Apply-Supreme-Filter">Apply Supreme Filter</a>, but smoother <li>`edgeLow` - similar to `general` in <a href="#Apply-Supreme-Filter">Apply Supreme Filter</a>, but with low sharpness <li>`edgeHigh` - similar to `general` in <a href="#Apply-Supreme-Filter">Apply Supreme Filter</a>, but with high sharpness <li>`edgePro` - similar to Edge High but with more brightness and contrast </ul>    |
+| `enhancementMode`    | string	     | The Select enhancement mode. Enum: <ul> <li>`none` <li>`smooth` -  similar to `general` in <a href="#Apply-Supreme-Filter">Apply Supreme Filter</a>, but smoother <li>`edgeLow` - similar to `general` in <a href="#Apply-Supreme-Filter">Apply Supreme Filter</a>, but with low sharpness <li>`edgeHigh` - similar to `general` in <a href="#Apply-Supreme-Filter">Apply Supreme Filter</a>, but with high sharpness <li>`edgePro` - similar to `edgeHigh` but with more brightness and contrast </ul>    |
 | `lutInfo`            | object <a href="#LutInfo">(LutInfo)</a> | Describes the lookup table (LUT) mapping applied to an image   |
 
 
