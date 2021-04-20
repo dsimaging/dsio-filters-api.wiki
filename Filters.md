@@ -141,7 +141,7 @@ Request body schema: application/json
 
 | Name                                 | Type               | Description              |
 | --------                             | --------           | --------------------      |
-| `task`                               | string	            | The task associated with the filter. Enum: <ul><li>`general` - emphasis on general tooth and bone but without metal detection <li>`endodontic` - same as General but with metal detection <li>`periodontic` - similar to Endodontic but with more emphasis on soft tissue areas<li>`restorative` - more emphasis on areas and treatments related to dental restorations <li>`hygiene` - similar to General, but with a lighter overall tone</ul>    |
+| `task`                               | string	            | The task associated with the filter. Enum: <ul><li>`general` - emphasis on general tooth and bone but without metal detection <li>`endodontic` - same as General but with metal detection <li>`periodontic` - similar to Endodontic but with more emphasis on soft tissue areas<li>`restorative` - more emphasis on areas related to dental restorations <li>`hygiene` - similar to General, but with a lighter overall tone</ul>    |
 | `binningMode`                      | string	            | The binning mode used when the image was acquired. Enum: <ul><li>binned2x2 <li>unbinned </ul>    |
 | `sharpness`                          | number (float)     | The sharpness to apply to the image expressed as a percentage in the range 0-100   |
 | `lutInfo`                            | object <a href="#LutInfo">(LutInfo)</a> | Describes the lookup table (LUT) mapping applied to an image  |
