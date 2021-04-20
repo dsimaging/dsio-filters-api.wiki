@@ -200,11 +200,11 @@ Request body schema: application/json
 
 #### Body
 
-| Name                                 | Type                                                  | Description              |
-| --------                                | --------                                               | --------------------      |
-| `task`                                  | string	                                       | The task associated with the filter. Enum: <ul><li>general <li>endodontic <li>periodontic <li>restorative </ul>    |
-| `sharpness`                          | number (float)                                    | The sharpness to apply to the image expressed as a percentage in the range 0-100   |
-| `lutInfo`                               | object <a href="#LutInfo">(LutInfo)</a>      | Describes the lookup table (LUT) mapping applied to an image   |
+| Name                                 | Type                                          | Description              |
+| --------                             | --------                                      | --------------------      |
+| `task`                               | string	                                       | The task associated with the filter. Enum: <ul><li>`general` - balanced for general tooth and bone display<li>`endodontic` - emphasis on root apices, pulp chamber, lamina dura, periodontal ligament, cementum<li>`periodontic` - emphasis on alveolar and crestal bone, calculus<li>`restorative` - emphasis on enamel, dentin, DEJ, CEJ  </ul>    |
+| `sharpness`                          | number (float)                                 | The sharpness to apply to the image expressed as a percentage in the range 0-100   |
+| `lutInfo`                               | object <a href="#LutInfo">(LutInfo)</a>     | Describes the lookup table (LUT) mapping applied to an image   |
 
 
 #### Example
