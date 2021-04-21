@@ -1,4 +1,4 @@
-Applies filters to image resources.
+This page is concerned with applying filters to image resources.
 
 ## Unmap Image <a name="Unmap-Image"></a>
 
