@@ -6,7 +6,7 @@ Applies filters to image resources.
 POST/images/{id}/filters/unmap
 ```
 
-This method removes the gamma map described by <a href="#LutInfo">LutInfo</a> and applied to the image and returns the original image.
+This method removes the gamma map described by <a href="#LutInfo">LutInfo</a> and returns the original image.
 
 ### Authorization
 
