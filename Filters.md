@@ -142,7 +142,7 @@ Request body schema: application/json
 | Name                                 | Type               | Description              |
 | --------                             | --------           | --------------------      |
 | `task`                               | string	            | The task associated with the filter. Enum: <ul><li>`general` - emphasis on general tooth and bone but without metal detection <li>`endodontic` - same as `general` but with metal detection <li>`periodontic` - similar to `endodontic` but with more emphasis on soft tissue areas<li>`restorative` - more emphasis on areas related to dental restorations <li>`hygiene` - similar to `general`, but with a lighter overall tone</ul>    |
-| `binningMode`                      | string	            | The binning mode used when the image was acquired. Enum: <ul><li>binned2x2 <li>unbinned </ul>    |
+| `binningMode`                      | string	            | The binning mode used when the image was acquired. Enum: <ul><li>binned2x2 - Four pixels are combined to form a single pixel. The resolution of the exposure is then lower and less storage space is required. <li>unbinned - Provides maximum image quality</ul>    |
 | `sharpness`                          | number (float)     | The sharpness to apply to the image expressed as a percentage in the range 0-100   |
 | `lutInfo`                            | object <a href="#LutInfo">(LutInfo)</a> | Describes the lookup table (LUT) mapping applied to an image  |
 
