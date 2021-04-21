@@ -2,7 +2,7 @@ Welcome to the landing page for the Dentsply Sirona Intraoral Filters API. The A
 
 ## General Information
 
-An Overview of the API includes more information regarding use cases and methods.  
+An [Overview](https://github.com/dsimaging/dsio-filters-api/wiki/Overview) of the API includes more information regarding use cases and methods.  
 
 ## Authentication
 
