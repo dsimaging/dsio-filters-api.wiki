@@ -127,7 +127,7 @@ This method applies the Supreme Filter to the specified image resource and retur
 
 200 Success
 
-400 Supplied SelectFilter contains invalid parameters
+400 Supplied Supreme Filter contains invalid parameters
 
 404 Image resource not found
 
@@ -142,7 +142,7 @@ Request body schema: application/json
 | Name                                 | Type               | Description              |
 | --------                             | --------           | --------------------      |
 | `task`                               | string	            | The task associated with the filter. Enum: <ul><li>`general` - emphasis on general tooth and bone but without metal detection <li>`endodontic` - same as `general` but with metal detection <li>`periodontic` - similar to `endodontic` but with more emphasis on soft tissue areas<li>`restorative` - more emphasis on areas related to dental restorations <li>`hygiene` - similar to `general`, but with a lighter overall tone</ul>    |
-| `binningMode`                      | string	            | The binning mode used when the image was acquired. Enum: <ul><li>binned2x2 - Four pixels are combined to form a single pixel. The resolution of the exposure is lower but less storage space is required. <li>unbinned - Provides maximum image quality</ul>    |
+| `binningMode`                      | string	            | The binning mode used when the image was acquired. Must be obtained from the `AcquisitionInfo` object of the `ImageInfo`. Enum: <ul><li>binned2x2 - Four pixels are combined to form a single pixel. The resolution of the exposure is lower but less storage space is required. <li>unbinned - Provides maximum image quality</ul>    |
 | `sharpness`                          | number (float)     | The sharpness to apply to the image expressed as a percentage in the range 0-100   |
 | `lutInfo`                            | object <a href="#LutInfo">(LutInfo)</a> | Describes the lookup table (LUT) mapping applied to an image. This information should be obtained from the `ImageInfo` property of the image acquired from the Modality API.  |
 
