@@ -46,10 +46,7 @@ Response schema: application/json
 "id": "160c98f9-d188-4118-94c4-697161fd5caf",
 "mediaType": "image/png",
 "url": "https://example.com/images/160c98f9-d188-4118-94c4-697161fd5caf/file.png",
-"modalitySession": {
-  "sessionId": "451f7e06-5827-4c99-b6fb-b9c330ca922c",
-  "imageId": "39db323b-198d-4219-b79e-ca918cde5be5"
-  }
+"modalitySession": null
 }
 ```
 
