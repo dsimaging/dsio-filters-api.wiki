@@ -188,7 +188,7 @@ This method applies the AE Filter to the specified image resource and returns th
 
 200 Success
 
-400 Supplied SelectFilter contains invalid parameters
+400 Supplied AEFilter contains invalid parameters
 
 404 Image resource not found
 
