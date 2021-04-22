@@ -36,8 +36,8 @@ Response schema: application/json
 | --------          | --------    | ------------------------------------------------------------------- |
 | `id`              | string      | The resource id associated with the image                       |
 | `mediaType`       | string      | The media type describing the format of the image data   |
-| `url          `   | string      | The Url where the media resource can be downloaded.    |
-| `modalitySession` | object   <a href="#modalitySession">(modalitySession)</a>   | Optional object that, when present, indicates that the resource belongs to a session created with the Modality API.             |
+| `url          `   | string      | The Url where the media resource can be downloaded    |
+| `modalitySession` | object      | Null (an uploaded image is not associated with a Modality session)   |
 
 #### Example
 
