@@ -62,9 +62,9 @@ This method applies the Select Filter to the specified image resource and return
 
 ### Path Parameter
 
-| Parameter      | Type        |  Required?      | Description                                        |
-| --------           | --------      | -------------      | --------------------------                        |
-| `id`                 | string        |  Yes                | Id of the image resource to process    |
+| Parameter      | Type        |  Required?      | Description                            |
+| --------       | --------    | -------------   | --------------------------             |
+| `id`           | string      |  Yes            | Id of the image resource to process    |
 
 ### Responses
 
@@ -85,7 +85,7 @@ Request body schema: application/json
 | Name                 | Type        | Description              |
 | --------             | --------    | --------------------     |
 | `enhancementMode`    | string	     | The Select enhancement mode. Enum: <ul> <li>`none` <li>`smooth` -  similar to `general` in <a href="#Apply-Supreme-Filter">Apply Supreme Filter</a>, but smoother <li>`edgeLow` - similar to `general` in <a href="#Apply-Supreme-Filter">Apply Supreme Filter</a>, but with low sharpness <li>`edgeHigh` - similar to `general` in <a href="#Apply-Supreme-Filter">Apply Supreme Filter</a>, but with high sharpness <li>`edgePro` - similar to `edgeHigh` but with more brightness and contrast </ul>    |
-| `lutInfo`            | object <a href="#LutInfo">(LutInfo)</a> | Describes the lookup table (LUT) mapping applied to an image   |
+| `lutInfo`            | object <a href="#LutInfo">(LutInfo)</a> | Describes the lookup table (LUT) mapping applied to an image. This information should be obtained from the `ImageInfo` property of the image acquired from the Modality API.   |
 
 
 #### Example
@@ -120,8 +120,8 @@ This method applies the Supreme Filter to the specified image resource and retur
 ### Path Parameter
 
 | Parameter      | Type        |  Required?      | Description                                        |
-| --------           | --------      | -------------      | --------------------------                        |
-| `id`                 | string        |  Yes                | Id of the image resource to process    |
+| --------       | --------    | -------------   | --------------------------                        |
+| `id`           | string      |  Yes            | Id of the image resource to process    |
 
 ### Responses
 
@@ -144,7 +144,7 @@ Request body schema: application/json
 | `task`                               | string	            | The task associated with the filter. Enum: <ul><li>`general` - emphasis on general tooth and bone but without metal detection <li>`endodontic` - same as `general` but with metal detection <li>`periodontic` - similar to `endodontic` but with more emphasis on soft tissue areas<li>`restorative` - more emphasis on areas related to dental restorations <li>`hygiene` - similar to `general`, but with a lighter overall tone</ul>    |
 | `binningMode`                      | string	            | The binning mode used when the image was acquired. Enum: <ul><li>binned2x2 - Four pixels are combined to form a single pixel. The resolution of the exposure is lower but less storage space is required. <li>unbinned - Provides maximum image quality</ul>    |
 | `sharpness`                          | number (float)     | The sharpness to apply to the image expressed as a percentage in the range 0-100   |
-| `lutInfo`                            | object <a href="#LutInfo">(LutInfo)</a> | Describes the lookup table (LUT) mapping applied to an image  |
+| `lutInfo`                            | object <a href="#LutInfo">(LutInfo)</a> | Describes the lookup table (LUT) mapping applied to an image. This information should be obtained from the `ImageInfo` property of the image acquired from the Modality API.  |
 
 
 #### Example
@@ -200,11 +200,11 @@ Request body schema: application/json
 
 #### Body
 
-| Name                                 | Type                                          | Description              |
-| --------                             | --------                                      | --------------------      |
-| `task`                               | string	                                       | The task associated with the filter. Enum: <ul><li>`general` - balanced for general tooth and bone display<li>`endodontic` - emphasis on root apices, pulp chamber, lamina dura, periodontal ligament, and cementum<li>`periodontic` - emphasis on alveolar and crestal bone and calculus<li>`restorative` - emphasis on enamel, dentin, DEJ, and CEJ  </ul>    |
-| `sharpness`                          | number (float)                                 | The sharpness to apply to the image expressed as a percentage in the range 0-100   |
-| `lutInfo`                               | object <a href="#LutInfo">(LutInfo)</a>     | Describes the lookup table (LUT) mapping applied to an image   |
+| Name                    | Type                                        | Description              |
+| --------                | --------                                    | --------------------      |
+| `task`                  | string	                                | The task associated with the filter. Enum: <ul><li>`general` - balanced for general tooth and bone display<li>`endodontic` - emphasis on root apices, pulp chamber, lamina dura, periodontal ligament, and cementum<li>`periodontic` - emphasis on alveolar and crestal bone and calculus<li>`restorative` - emphasis on enamel, dentin, DEJ, and CEJ  </ul>    |
+| `sharpness`             | number (float)                                 | The sharpness to apply to the image expressed as a percentage in the range 0-100   |
+| `lutInfo`               | object <a href="#LutInfo">(LutInfo)</a>     | Describes the lookup table (LUT) mapping applied to an image. This information should be obtained from the `ImageInfo` property of the image acquired from the Modality API.   |
 
 
 #### Example
