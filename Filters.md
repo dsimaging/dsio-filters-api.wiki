@@ -127,7 +127,7 @@ This method applies the Supreme Filter to the specified image resource and retur
 
 200 Success
 
-400 Supplied Supreme Filter contains invalid parameters
+400 Supplied SupremeFilter contains invalid parameters
 
 404 Image resource not found
 
