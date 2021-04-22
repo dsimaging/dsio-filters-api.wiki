@@ -1,4 +1,4 @@
-This page is concerned with filters and image resources.
+This page is concerned with post-processing filters and image resources.
 
 ## Unmap Image <a name="Unmap-Image"></a>
 
