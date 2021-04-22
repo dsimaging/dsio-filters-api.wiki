@@ -184,7 +184,7 @@ This method deletes an image resource from the filters service. This image will 
 
 | Parameter      | Type         |  Required?       | Description                            |
 | --------       | --------     | -------------    | --------------------------             |
-| `id`           | string       |  Yes             | Id of the image resource to delete     |
+| `id`           | string       |  Yes             | Id of the image resource to delete.  *Please note that if the resource was created from an active modality session, the image will not be deleted from the modality session. This will be done by the Modality API when the session is ended.*    |
 
 ### Responses
 
