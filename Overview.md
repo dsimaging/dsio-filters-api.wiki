@@ -54,7 +54,7 @@ This section contains a list of authorization methods that support and validate 
 
 ### Requests
 
-Many of the methods in the Filters API include a request body, sometimes referred to as a payload, as an object in the form of JSON data. The POST methods described on the Images and Filters pages are examples of this implementation.
+Many of the methods in the Filters API include a request body, sometimes referred to as a payload, as an object in the form of JSON data. The POST methods described on the [Images](https://github.com/dsimaging/dsio-filters-api/wiki/Images) and [Filters](https://github.com/dsimaging/dsio-filters-api/wiki/Filters) pages are examples of this implementation.
 
 The `LutInfo `property is needed as part of the request body for every Filter API call. Additionally, some filters, such as the Supreme filter, require the `binningMode` property of `AcquisitionInfo`.
 
