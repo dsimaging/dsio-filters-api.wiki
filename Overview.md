@@ -56,7 +56,7 @@ This section contains a list of authorization methods that support and validate 
 
 Many of the methods in the Filters API include a request body, sometimes referred to as a payload, as an object in the form of JSON data. The POST methods described on the Images and Filters pages are examples of this implementation.
 
-The `LutInfo `property is needed as part of the request body for every Filter API call. Additionally, there are some filters, such as the Supreme filter, that require the `binningMode` property of `AcquisitionInfo`.
+The `LutInfo `property is needed as part of the request body for every Filter API call. Additionally, some filters, such as the Supreme filter, require the `binningMode` property of `AcquisitionInfo`.
 
 ### Path Parameters
 
