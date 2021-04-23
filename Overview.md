@@ -43,7 +43,7 @@ This section contains a list of authorization methods that support and validate 
 
 ### Requests
 
-Many methods in the Filters API include a request body, sometimes referred to as a payload, as an object in the form of JSON data. The POST commands are examples of this implementation.
+Many of the methods in the Filters API include a request body, sometimes referred to as a payload, as an object in the form of JSON data. The POST methods are examples of this implementation.
 
 ### Path Parameters
 
