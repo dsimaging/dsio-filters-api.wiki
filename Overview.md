@@ -43,13 +43,7 @@ This section contains a list of authorization methods that support and validate 
 
 ### Requests
 
-Several methods include a request body, sometimes referred to as a payload, as an object in the form of JSON data. The following methods include a request body:
-
-1. `POST` – References an image in the current modality session
-2. `POST` – Describes the mapping applied to the image resource
-3. `POST` – Describes the parameters used to process the image.
-
-Additional information is supplied in the Body section.
+Many methods in the Filters API include a request body, sometimes referred to as a payload, as an object in the form of JSON data. The POST commands are examples of this implementation.
 
 ### Path Parameters
 
