@@ -7,13 +7,15 @@ The API is separated into two functional categories:
 
 The API can be used as described in this documentation without the presence of Sidexis software.
 
-## Typical Use Cases
+## Use Cases
 
-The Dentsply Sirona Intraoral Filters API can be used with images from the following sensors, including:
+Each of the filters described in this API (AE, Supreme, and Select) has been optimized for the corresponding sensor type supported by the Modality API. To determine the appropriate filter for a specific image, use the _family_ property of `SensorInfo` (which is also part of `ImageInfo`).
 
-* 	Schick AE / Xios AE
-* 	Schick 33 / Xios XG Supreme
-* 	Schick Elite / Xios XG Select.
+The _family_ property will include one of the following:
+
+* 	Velocity - in this case use the AE Filter API 
+* 	Supreme - in this case use the Supreme Filter API
+* 	Select - in this case use the Select Filter API.
 
 ## Document Structure
 
