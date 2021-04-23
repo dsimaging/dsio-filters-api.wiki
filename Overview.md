@@ -7,6 +7,15 @@ The API is separated into two functional categories:
 
 The API can be used as described in this documentation without the presence of Sidexis software.
 
+## Creating Image Resources
+
+To apply a filter, an image resource must be created first. There are two different ways to create this resource:
+
+1. Upload a PNG file obtained from the Modality API
+2. Reference an existing image acquired in an active modality session. The modality session must be active (not ended) in order to apply a filter to this image.
+
+In both cases, `LutInfo ` and any additional filter data must be supplied to the filter operation using information from the `ImageInfo ` object.
+
 ## Use Cases
 
 Each of the filters described in this API (AE, Supreme, and Select) has been optimized for the corresponding sensor type supported by the Modality API. To determine the appropriate filter for a specific image, use the _family_ property of `SensorInfo` (which is also part of `ImageInfo`).
