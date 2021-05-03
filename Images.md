@@ -60,7 +60,7 @@ Response schema: application/json
 POST/images/modality
 ```
 
-This method creates a new image resource by referencing an image captured in a current modality session. When filter operations are complete, delete the resource with the `Delete Image Resource` API call. If the `Delete Image Resource` call is not used, the resource will be deleted automatically after the `expires` timestamp.
+This method creates a new image resource by referencing an image captured in a current modality session. This resource will only be available as long as the modality session is active. When filter operations are complete, delete the resource with the `Delete Image Resource` API call. If the `Delete Image Resource` call is not used, the resource will be deleted automatically after the `expires` timestamp.
 
 ### Authorization
 
