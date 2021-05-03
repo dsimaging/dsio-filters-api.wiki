@@ -6,7 +6,7 @@ This page is concerned with managing image resources for processing.
 POST/images
 ```
 
-This method creates a new image by uploading a 16-bit grayscale PNG image file.
+This method creates a new image by uploading a 16-bit grayscale PNG image file. When filter operations are completed, delete the resource with the `Delete Image Resource` API call. If the `Delete Image Resource` call is not used, the resource will be deleted automatically after the `expires` timestamp.
 
 ### Authorization
 
@@ -36,7 +36,9 @@ Response schema: application/json
 | --------          | --------    | ------------------------------------------------------------------- |
 | `id`              | string      | The resource id associated with the image                       |
 | `mediaType`       | string      | The media type describing the format of the image data   |
-| `url          `   | string      | The Url where the media resource can be downloaded    |
+| `createdOn`       | string      | Timestamp indicating when the resource was created     |
+| `expires  `       | string      | Timestamp indicating when the resource will expire automatically and be deleted       |
+| `url          `   | string      | The Url where the media resource can be downloaded       |
 | `modalitySession` | object      | Null (an uploaded image is not associated with a Modality session)   |
 
 #### Example
