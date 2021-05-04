@@ -1,12 +1,12 @@
 This page is concerned with managing image resources for processing.
 
-## Upload New Image Resource for Processing <a name="Upload-New-Image-Resource-for-Processing"></a>
+## Create Image Resource <a name="Create-Image-Resource"></a>
 
 ```
 POST/images
 ```
 
-This method creates a new image by uploading a 16-bit grayscale PNG image file. When filter operations are complete, the resource should be deleted with the `Delete Image Resource` API call. If the `Delete Image Resource` call is not used, the resource will be deleted automatically after the `expires` timestamp.
+This method creates a new image resource by uploading a 16-bit grayscale PNG image file. When filter operations are complete, the resource should be deleted with the `Delete Image Resource` API call. If the `Delete Image Resource` call is not used, the resource will be deleted automatically after the `expires` timestamp.
 
 ### Authorization
 
@@ -54,13 +54,13 @@ Response schema: application/json
 }
 ```
 
-## Create Image Resource from Modality Session <a name="Create-Image-Resource-from-Modality-Session"></a>
+## Create Modality Resource <a name="Create-Modality-Resource"></a>
 
 ```
 POST/images/modality
 ```
 
-This method creates a new image resource by referencing an image captured in a current modality session. This resource will only be available as long as the modality session is active. When filter operations are complete, the resource should be deleted with the `Delete Image Resource` API call. If the `Delete Image Resource` call is not used, the resource will be deleted automatically after the `expires` timestamp.
+This method creates a new image resource by referencing an image captured in a current modality session. This resource will only be available for as long as the modality session is active. When filter operations are complete, the resource should be deleted with the `Delete Image Resource` API call. If the `Delete Image Resource` call is not used, the resource will be deleted automatically after the `expires` timestamp.
 
 ### Authorization
 
@@ -210,4 +210,4 @@ To reduce the repetition of long descriptions in the documentation, complex obje
 | `sessionId`      | string      | Id of modality session.                       |
 | `imageId`        | string      | Id of the image acquired by modality   |
 
-Back to <a href="#Upload-New-Image-Resource-for-Processing">Upload New Image Resource for Processing</a> or <a href="#Create-Image-Resource-from-Modality-Session">Create Image Resource from Modality Session</a> or <a href="#Get-Image-Resource">Get Image Resource</a>
+Back to <a href="#Create-Image-Resource">Create Image Resource</a> or <a href="#Create-Modality-Resource">Create Modality Resource</a> or <a href="#Get-Image-Resource">Get Image Resource</a>
