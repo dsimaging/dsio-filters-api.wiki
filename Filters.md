@@ -152,7 +152,7 @@ Request body schema: application/json
 ```
 {
 "task": "general",
-"binningMode": "binned",
+"binningMode": "unbinned",
 "sharpness": 70,
 "lutInfo": {
   "gamma": 2.3,
