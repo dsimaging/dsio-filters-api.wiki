@@ -106,9 +106,9 @@ Response schema: application/json
 | --------                  | --------    | ------------------------------------------------------------------- |
 | `id`                      | string      | The resource id associated with the image                |
 | `mediaType`               | string      | The media type describing the format of the image data   |
-| `url          `           | string      | The Url where the media resource can be downloaded.      |
-| `createdOn`       | string      | Timestamp indicating when the resource was created     |
-| `expires  `       | string      | Timestamp indicating when the resource will expire automatically and be deleted       |
+| `url          `           | string      | The Url where the media resource can be downloaded      |
+| `createdOn`               | string      | Timestamp indicating when the resource was created     |
+| `expires  `               | string      | Timestamp indicating when the resource will expire automatically and be deleted       |
 | `modalitySession`         | object   <a href="#modalitySession">(modalitySession)</a>   | Indicates that the resource belongs to a session created with the Modality API.           |
 
 #### Example
@@ -159,7 +159,9 @@ Response schema: application/json
 | --------                 | --------    | ------------------------------------------------------------------- |
 | `id`                     | string      | The resource id associated with the image                       |
 | `mediaType`              | string      | The media type describing the format of the image data   |
-| `url          `          | string      | The Url where the media resource can be downloaded.    |
+| `url          `          | string      | The Url where the media resource can be downloaded    |
+| `createdOn`              | string      | Timestamp indicating when the resource was created     |
+| `expires  `              | string      | Timestamp indicating when the resource will expire automatically and be deleted       |
 | `modalitySession`        | object   <a href="#modalitySession">(modalitySession)</a>   | Optional object that when present indicates that the resource belongs to a session created with the Modality API.             |
 
 #### Example
@@ -169,9 +171,11 @@ Response schema: application/json
 "id": "160c98f9-d188-4118-94c4-697161fd5caf",
 "mediaType": "image/png",
 "url": "https://example.com/images/160c98f9-d188-4118-94c4-697161fd5caf/file.png",
+"createdOn": "2021-05-03T14:56:00.000Z",
+"expires": "2021-05-03T22:56:00.000Z",
 "modalitySession": {
-    "sessionId": "451f7e06-5827-4c99-b6fb-b9c330ca922c",
-    "imageId": "39db323b-198d-4219-b79e-ca918cde5be5"
+  "sessionId": "451f7e06-5827-4c99-b6fb-b9c330ca922c",
+  "imageId": "39db323b-198d-4219-b79e-ca918cde5be5"
   }
 }
 ```
