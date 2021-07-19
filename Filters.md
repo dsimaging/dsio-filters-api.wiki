@@ -26,6 +26,10 @@ This method removes the gamma map described by <a href="#LutInfo">LutInfo</a> an
 
 404 Image resource not found
 
+Response schema: image/*
+
+The body of a successful response will contain binary data in the format defined by the Content Type header (typically, image/png).
+
 ### Request
 
 Request body schema: application/json
@@ -73,6 +77,10 @@ This method applies the Select Filter to the specified image resource and return
 400 Supplied SelectFilter contains invalid parameters
 
 404 Image resource not found
+
+Response schema: image/*
+
+The body of a successful response will contain binary data in the format defined by the Content Type header (typically, image/png).
 
 ### Request
 
@@ -130,6 +138,10 @@ This method applies the Supreme Filter to the specified image resource and retur
 400 Supplied SupremeFilter contains invalid parameters
 
 404 Image resource not found
+
+Response schema: image/*
+
+The body of a successful response will contain binary data in the format defined by the Content Type header (typically, image/png).
 
 ### Request
 
@@ -191,6 +203,10 @@ This method applies the AE Filter to the specified image resource and returns th
 400 Supplied AEFilter contains invalid parameters
 
 404 Image resource not found
+
+Response schema: image/*
+
+The body of a successful response will contain binary data in the format defined by the Content Type header (typically, image/png).
 
 ### Request
 
