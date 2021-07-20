@@ -207,10 +207,10 @@ This method deletes an image resource from the filters service. This image will 
 ## Get Image Media<a name="GetImageMedia"></a>
 
 ```
-GET /acquisition/{sensorId}/images/{imageId}/media
+GET /images/{id}/media
 ```
 
-This method returns the media representing the specified image.
+This method returns the media associated with an image resource.
 
 ### Authorization
 
@@ -233,34 +233,6 @@ Response schema: image/*
 
 The body of a successful response will contain binary data in the format defined by the Content Type header (typically, image/png).
 
-## Get Image Preview Media<a name="GetImagePreviewMedia"></a>
-
-```
-GET /acquisition/{sensorId}/images/{imageId}/preview
-```
-
-This method returns the media representing a thumbnail of the specified image.
-
-### Authorization
-
-`BasicAuth`
-
-### Path Parameters
-
-| Parameter      | Type        |  Required?       | Description               |
-| --------            | --------     | -------------    | --------------------------  |
-| `sessionId`      | string       |  Yes               | The session id             |
-| `imageId`        | string       |  Yes               | The image id               |
-
-### Responses
-
-200 Success
-
-404 Session or image not found
-
-Response schema: image/*
-
-The body of a successful response will contain binary data in the format defined by the Content Type header (typically, image/jpg).
 
 ## Models
 To reduce the repetition of long descriptions in the documentation, complex objects are collected in this section. 
