@@ -207,7 +207,7 @@ This method deletes an image resource from the filters service. This image will 
 ## Get Image Media<a name="GetImageMedia"></a>
 
 ```
-GET /images/{id}/media
+GET/images/{id}/media
 ```
 
 This method returns the media associated with an image resource.
