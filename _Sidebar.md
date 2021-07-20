@@ -7,7 +7,6 @@
     *  [Get Image Resource](Images#get-image-resource-)
     *  [Delete Image Resource](Images#delete-image-resource)
     *  [Get Image Media](Images#get-image-media)
-    *  [Get Image Preview Media](Images#get-image-preview-media)
 * [Filters](Filters)
     *  [Unmap Image](Filters#unmap-image-)
     *  [Select Filter](Filters#apply-select-filter-)
