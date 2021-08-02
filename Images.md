@@ -18,6 +18,7 @@ No parameters
 
 ### Request
 Content-Type: image/png
+
 Request body schema: Binary
 
 ### Responses
