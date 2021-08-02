@@ -17,8 +17,8 @@ This method creates a new image resource by uploading a 16-bit grayscale PNG ima
 No parameters
 
 ### Request
-
-Request body schema: image/png
+Content-Type: image/png
+Request body schema: Binary
 
 ### Responses
 
