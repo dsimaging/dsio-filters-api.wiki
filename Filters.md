@@ -1,4 +1,14 @@
-This page is concerned with post-processing filters and image resources.
+This page is concerned with post-processing filters and image resources. All of the filter Api methods return a binary response representing the filtered image media that is encoded in a format described by the _Content-Type_ header. The default format is PNG (image/png), however, the response can be controlled by the caller by specifying a desired media format in the _Accept_ header. The following are accepted values for the _Accept_ header:
+
+| Accept     | Response schema            |
+| ---------- | -------------------------- |
+| image/png  | PNG format                 |
+| image/tiff | TIFF format                |
+| image/jpeg | JPEG format                |
+| image/gif  | GIF format                 |
+
+Note that only PNG and TIFF formats support 16-bit gray scale images. All other types are compressed and may contain some data loss.
+
 
 ## Unmap Image <a name="Unmap-Image"></a>
 
