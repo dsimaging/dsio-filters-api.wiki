@@ -32,35 +32,13 @@ This method removes the gamma map described by <a href="#LutInfo">LutInfo</a> an
 
 200 Success
 
-400 Supplied Lutinfo contains invalid parameters
-
 404 Image resource not found
+
+410 Image media for this resource could not be found
 
 Response schema: image/*
 
 The body of a successful response will contain binary data in the format defined by the Content Type header (typically, image/png).
-
-### Request
-
-Request body schema: application/json
-
-#### Body
-
-The <a href="#LutInfo">LutInfo</a> describing the mapping that was applied to the image resource.
-
-#### Example
-
-```
-{
- "gamma": 2.3,
- "slope": 65535,
- "offset": 0,
- "totalGrays": 4096,
- "minimumGray": 3612,
- "maximumGray": 418
-}
-
-```
 
 ## Apply Select Filter <a name="Apply-Select-Filter"></a>
 
@@ -88,6 +66,8 @@ This method applies the Select Filter to the specified image resource and return
 
 404 Image resource not found
 
+410 Image media for this resource could not be found
+
 Response schema: image/*
 
 The body of a successful response will contain binary data in the format defined by the Content Type header (typically, image/png).
@@ -103,22 +83,12 @@ Request body schema: application/json
 | Name                 | Type        | Description              |
 | --------             | --------    | --------------------     |
 | `enhancementMode`    | string	     | The Select enhancement mode. Enum: <ul> <li>`smooth` -  similar to `general` in <a href="#Apply-Supreme-Filter">Apply Supreme Filter</a>, but smoother <li>`edgeLow` - similar to `general` in <a href="#Apply-Supreme-Filter">Apply Supreme Filter</a>, but with low sharpness <li>`edgeHigh` - similar to `general` in <a href="#Apply-Supreme-Filter">Apply Supreme Filter</a>, but with high sharpness <li>`edgePro` - similar to `edgeHigh` but with more brightness and contrast </ul>    |
-| `lutInfo`            | object <a href="#LutInfo">(LutInfo)</a> | Describes the lookup table (LUT) mapping applied to an image. This information should be obtained from the `ImageInfo` property of the image acquired from the Modality API.   |
-
 
 #### Example
 
 ```
 {
  "enhancementMode": "edgePro",
- "lutInfo": {
-    "gamma": 2.3,
-    "slope": 65535,
-    "offset": 0,
-    "totalGrays": 4096,
-    "minimumGray": 3612,
-    "maximumGray": 418
-  }
 }
 
 ```
@@ -149,6 +119,8 @@ This method applies the Supreme Filter to the specified image resource and retur
 
 404 Image resource not found
 
+410 Image media for this resource could not be found
+
 Response schema: image/*
 
 The body of a successful response will contain binary data in the format defined by the Content Type header (typically, image/png).
@@ -164,9 +136,7 @@ Request body schema: application/json
 | Name                                 | Type               | Description              |
 | --------                             | --------           | --------------------      |
 | `task`                               | string	            | The task associated with the filter. Enum: <ul><li>`general` - emphasis on general tooth and bone but without metal detection <li>`endodontic` - same as `general` but with metal detection <li>`periodontic` - similar to `endodontic` but with more emphasis on soft tissue areas<li>`restorative` - more emphasis on areas related to dental restorations <li>`hygiene` - similar to `general` but with a lighter overall tone</ul>    |
-| `binningMode`                      | string	            | The binning mode used when the image was acquired. Must be obtained from the `AcquisitionInfo` object of the `ImageInfo`. Enum: <ul><li>binned2x2 - Four pixels are combined to form a single pixel. The resolution of the exposure is lower but less storage space is required. <li>unbinned - Provides maximum image quality</ul>    |
 | `sharpness`                          | number (float)     | The sharpness to apply to the image expressed as a percentage in the range 0-100   |
-| `lutInfo`                            | object <a href="#LutInfo">(LutInfo)</a> | Describes the lookup table (LUT) mapping applied to an image. This information should be obtained from the `ImageInfo` property of the image acquired from the Modality API.  |
 
 
 #### Example
@@ -174,16 +144,7 @@ Request body schema: application/json
 ```
 {
 "task": "general",
-"binningMode": "unbinned",
 "sharpness": 70,
-"lutInfo": {
-  "gamma": 2.3,
-  "slope": 65535,
-  "offset": 0,
-  "totalGrays": 4096,
-  "minimumGray": 3612,
-  "maximumGray": 418
-  }
 }
 
 ```
@@ -214,6 +175,8 @@ This method applies the AE Filter to the specified image resource and returns th
 
 404 Image resource not found
 
+410 Image media for this resource could not be found
+
 Response schema: image/*
 
 The body of a successful response will contain binary data in the format defined by the Content Type header (typically, image/png).
@@ -230,7 +193,6 @@ Request body schema: application/json
 | --------                | --------                                    | --------------------      |
 | `task`                  | string	                                | The task associated with the filter. Enum: <ul><li>`general` - balanced for general tooth and bone display<li>`endodontic` - emphasis on root apices, pulp chamber, lamina dura, periodontal ligament, and cementum<li>`periodontic` - emphasis on alveolar and crestal bone and calculus<li>`restorative` - emphasis on enamel, dentin, DEJ, and CEJ  </ul>    |
 | `sharpness`             | number (float)                                 | The sharpness to apply to the image expressed as a percentage in the range 0-100   |
-| `lutInfo`               | object <a href="#LutInfo">(LutInfo)</a>     | Describes the lookup table (LUT) mapping applied to an image. This information should be obtained from the `ImageInfo` property of the image acquired from the Modality API.   |
 
 
 #### Example
@@ -239,14 +201,6 @@ Request body schema: application/json
 {
 "task": "general",
 "sharpness": 70,
-"lutInfo": {
-  "gamma": 2.3,
-  "slope": 65535,
-  "offset": 0,
-  "totalGrays": 4096,
-  "minimumGray": 3612,
-  "maximumGray": 418
-  }
 }
 
 ```
