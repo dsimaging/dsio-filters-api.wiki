@@ -204,19 +204,3 @@ Request body schema: application/json
 }
 
 ```
-
-## Models
-To reduce the repetition of long descriptions in the documentation, complex objects are collected in this section. 
-
-### <a name="LutInfo"></a> LutInfo 
-
-| Name               | Type                        | Description                                                                     |
-| --------           | --------                    | --------------------                                                            |
-| `gamma`            | number (double)     | Gamma value used in map                                               |
-| `slope`            | number (double)     | Slope value used in map                                                   |
-| `offset`           | number (double)     | Offset value used in map                                                  |
-| `totalGrays`       | number (integer)    | Total number of gray values in original (unmapped) image   |
-| `minimumGray`      | number (integer)    | Minimum gray value in original (unmapped) image              |
-| `maximumGray`      | number (integer)    | Maximum gray value in original (unmapped) image             |
-
-Back to <a href="#Unmap-Image">Unmap Image</a> or <a href="#Apply-Select-Filter">Apply Select Filter</a> or <a href="#Apply-Supreme-Filter">Apply Supreme Filter</a> or <a href="#Apply-AE-Filter">Apply AE Filter</a>
