@@ -16,7 +16,7 @@ Note that only PNG and TIFF formats support 16-bit gray scale images. All other 
 POST/images/{id}/filters/unmap
 ```
 
-This method removes the gamma map described by <a href="#LutInfo">LutInfo</a> and returns the original image.
+This method returns the original image.
 
 ### Authorization
 
