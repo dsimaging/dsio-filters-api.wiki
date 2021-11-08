@@ -55,8 +55,23 @@ Response schema: application/json
 "mediaType": "image/png",
 "url": "https://example.com/images/160c98f9-d188-4118-94c4-697161fd5caf/file.png",
 "createdOn": "2021-05-03T14:56:00.000Z",
-"expires": "2021-05-03T22:56:00.000Z",
-"modalitySession": null
+"imageInfo": {
+    "acquisitionInfo": {
+      "binning": "Unbinned"
+    },
+    "lutInfo": {
+      "gamma": 2.3,
+      "slope": 65535,
+      "offset": 0,
+      "totalGrays": 4096,
+      "minimumGray": 3612,
+      "maximumGray": 418
+    }
+  },
+ "modalitySession": {
+    "sessionId": "451f7e06-5827-4c99-b6fb-b9c330ca922c",
+    "imageId": "39db323b-198d-4219-b79e-ca918cde5be5"
+  }
 }
 ```
 
