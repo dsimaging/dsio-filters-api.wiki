@@ -17,7 +17,7 @@ This method creates a new image resource by uploading a 16-bit grayscale PNG ima
 No parameters
 
 ### Request
-Request body schema: image/png (i.e., Content-Type: image/png with binary data in PNG format)
+Request body schema: multipart/form-data
 
 ### Responses
 
@@ -36,7 +36,7 @@ Response schema: application/json
 | `id`              | string      | The resource id associated with the image                       |
 | `mediaType`       | string      | The media type describing the format of the image data   |
 | `createdOn`       | string      | Timestamp indicating when the resource was created     |
-| `expires  `       | string      | Timestamp indicating when the resource will expire automatically and be deleted       |
+| `expires  `       | string      | Timestamp indicating when the resource will expire automatically and be deleted             |
 | `url          `   | string      | The Url where the media resource can be downloaded       |
 | `modalitySession` | object      | Null (an uploaded image is not associated with a Modality session)   |
 
