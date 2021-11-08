@@ -19,6 +19,13 @@ No parameters
 ### Request
 Request body schema: multipart/form-data
 
+#### Body
+
+| Name                 | Type                       | Description                                |
+| --------                | --------                     | --------------------                       |
+| `imageInfo`        | object                    | Describes information about the image used to create an `ImageResource`. This information should be obtained directly from the corresponding `ImageInfo` object of the image acquired using the DSIO Modality API. Note that this object is a subset of the DSIO Modality API, thus allowing API consumers to use the same object for both.                 |
+| `imageMedia`    | string($binary)       | The media file to upload. This file must be a 16-bit PNG image.   |
+
 ### Responses
 
 201 Image resource created
