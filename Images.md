@@ -56,7 +56,7 @@ Response schema: application/json
 | >>>`totalGrays`    | number (integer)    | Total number of gray values in original (unmapped) image   |
 | >>>`minimumGray`   | number (integer)    | Minimum gray value in original (unmapped) image              |
 | >>>`maximumGray`   | number (integer)    | Maximum gray value in original (unmapped) image              |
-| >`modalitySession` |                     | Optional object that when present indicates that the resource belongs to a session created with the Modality API.   |
+| >`modalitySession` | object              | Optional object that when present indicates that the resource belongs to a session created with the Modality API.   |
 | >>`sessionId`      | string        | Id of modality session  |
 | >>`imageId`        | string        | Id of the image acquired by modality      |
 
