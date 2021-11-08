@@ -9,12 +9,14 @@ The API can be used as described in this documentation without the presence of S
 
 ## Creating Image Resources
 
-To apply a filter, an image resource must be created first. There are two different ways to create this resource:
+To apply a filter, an image resource must be created first with an image that was acquired with the [Modality API](https://github.com/dsimaging/dsio-modality-api.git). There are two different ways to create this resource:
 
-1. Upload a PNG file obtained from the [Modality API](https://github.com/dsimaging/dsio-modality-api.git)
+1. Upload a PNG file and `ImageInfo` obtained from the Modality API.
 2. Reference an existing image acquired in an active modality session. The modality session must be active (not ended) in order to apply a filter to this image.
 
-In both cases, `LutInfo ` and any additional filter data must be supplied to the filter operation using information from the `ImageInfo ` object.
+In you intend to only apply a filter once at the time of acquisition, then it is easier to use the second option and create the `ImageResource` using an active modality session.
+
+If you would like to apply a filter at a later time after the acquisition processed is finished, then you must use the first option and upload the image along with the `ImageInfo`. In order to support the use of the Dentsply Sirona Intraoral Filters API for these images, you must persist the image and the `ImageInfo` data in your application. The image must be retained in its original format (i.e., 16-bit grayscale PNG).
 
 ## Use Cases
 
@@ -55,8 +57,6 @@ This section contains a list of authorization methods that support and validate 
 ### Requests
 
 Many of the methods in the Filters API include a request body, sometimes referred to as a payload, as an object in the form of JSON data. The POST methods described on the [Images](https://github.com/dsimaging/dsio-filters-api/wiki/Images) and [Filters](https://github.com/dsimaging/dsio-filters-api/wiki/Filters) pages are examples of this implementation.
-
-The `LutInfo `property is needed as part of the request body for every Filter API call. Additionally, some filters, such as the Supreme filter, require the `binningMode` property of `AcquisitionInfo`.
 
 ### Path Parameters
 
