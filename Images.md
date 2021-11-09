@@ -136,14 +136,28 @@ Response schema: application/json
 
 #### Body
 
-| Name                      | Type        | Description                                                         |
-| --------                  | --------    | ------------------------------------------------------------------- |
-| `id`                      | string      | The resource id associated with the image                |
-| `mediaType`               | string      | The media type describing the format of the image data   |
-| `url          `           | string      | The Url where the media resource can be downloaded      |
-| `createdOn`               | string      | Timestamp indicating when the resource was created     |
-| `expires  `               | string      | Timestamp indicating when the resource will expire automatically and be deleted       |
-| `modalitySession`         | object   <a href="#modalitySession">(modalitySession)</a>   | Indicates that the resource belongs to a session created with the Modality API.           |
+| Name             | Type        | Description                                |
+| --------         | --------    | --------------------                          |
+| `ImageResource`  |             | Represents an image resource uploaded for processing.  |
+| >`id`            | string      | The resource id associated with the image                       |
+| >`mediaType`     | string      | The media type describing the format of the image data   |
+| >`url`           | string      | The Url where the media resource can be downloaded       |
+| >`createdOn`     | string      | Timestamp indicating when the resource was created     |
+| >`expires`       | string      | Timestamp indicating when the resource will expire automatically and be deleted|
+| >`imageInfo`     | object            | Describes information about the image used to create an `ImageResource`. This information should be obtained directly from the corresponding `ImageInfo` object of the image acquired using the DSIO Modality API. Note that this object is a subset of the DSIO Modality API, thus allowing API consumers to use the same object for both. |
+| >>`acquisitionInfo`| string    | Describes information regarding the acquisition from the DSIO Modality API. |
+| >>>`binning`       | string    | The binning mode used to acquire the image. Enum: <ul><li>`Binned2x2` - Combines pixels for a smaller file size image at lower resolution.  When `binning` is set to `Binned2x2` the sensor combines 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an `Unbinned` image, but with lower resolution. <li>`Unbinned` - The operation of combining pixels to achieve smaller file images is not performed.</ul> _Please note that acquiring images in either "binned" or "unbinned" mode is not a feature available for all sensors. Choosing these modes for sensors that do not support them will be ignored by the API._ |
+| >>`lutInfo`        | string      | The Url where the media resource can be downloaded       |
+| >>>`gamma`         | number (double)     | Gamma value used in map |
+| >>>`slope`         | number (double)     | Slope value used in map |
+| >>>`offset`        | number (double)     | Offset value used in map |
+| >>>`totalGrays`    | number (integer)    | Total number of gray values in original (unmapped) image   |
+| >>>`minimumGray`   | number (integer)    | Minimum gray value in original (unmapped) image              |
+| >>>`maximumGray`   | number (integer)    | Maximum gray value in original (unmapped) image              |
+| >`modalitySession` | object              | Optional object that when present indicates that the resource belongs to a session created with the Modality API.   |
+| >>`sessionId`      | string        | Id of modality session  |
+| >>`imageId`        | string        | Id of the image acquired by modality      |
+
 
 #### Example
 
@@ -153,8 +167,20 @@ Response schema: application/json
 "mediaType": "image/png",
 "url": "https://example.com/images/160c98f9-d188-4118-94c4-697161fd5caf/file.png",
 "createdOn": "2021-05-03T14:56:00.000Z",
-"expires": "2021-05-03T22:56:00.000Z",
-"modalitySession": {
+"imageInfo": {
+    "acquisitionInfo": {
+      "binning": "Unbinned"
+    },
+    "lutInfo": {
+      "gamma": 2.3,
+      "slope": 65535,
+      "offset": 0,
+      "totalGrays": 4096,
+      "minimumGray": 3612,
+      "maximumGray": 418
+    }
+  },
+ "modalitySession": {
     "sessionId": "451f7e06-5827-4c99-b6fb-b9c330ca922c",
     "imageId": "39db323b-198d-4219-b79e-ca918cde5be5"
   }
@@ -302,4 +328,4 @@ Back to <a href="#Create-Image-Resource">Create Image Resource</a> or <a href="#
 | >`sessionId`      | string        | Id of modality session  |
 | >`imageId`        | string        | Id of the image acquired by modality      |
 
-Back to <a href="#Create-Image-Resource">Create Image Resource</a>
+Back to <a href="#Create-Image-Resource">Create Image Resource</a> or <a href="#Create-Modality-Resource">Create Modality Resource</a>
