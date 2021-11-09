@@ -320,16 +320,7 @@ The body of a successful response will contain binary data in the format defined
 
 
 ## Models
-To reduce the repetition of long descriptions in the documentation, complex objects are collected in this section. 
-
-### <a name="modalitySession"></a> modalitySession 
-
-| Name             | Type        | Description                                   |
-| --------         | --------    | ---------------------------------------       |
-| `sessionId`      | string      | Id of modality session.                       |
-| `imageId`        | string      | Id of the image acquired by modality   |
-
-Back to <a href="#Create-Image-Resource">Create Image Resource</a> or <a href="#Create-Modality-Resource">Create Modality Resource</a> or <a href="#Get-Image-Resource">Get Image Resource</a>
+For reference, complex objects are collected in this section. 
 
 ### ImageResource
 | Name             | Type        | Description                                   |
