@@ -330,18 +330,30 @@ For reference, complex objects are collected in this section.
 | `url`           | string      | The Url where the media resource can be downloaded       |
 | `createdOn`     | string      | Timestamp indicating when the resource was created     |
 | `expires`       | string      | Timestamp indicating when the resource will expire automatically and be deleted|
-| `imageInfo`     | object            | Describes information about the image used to create an `ImageResource`. This information should be obtained directly from the corresponding `ImageInfo` object of the image acquired using the DSIO Modality API. Note that this object is a subset of the DSIO Modality API, thus allowing API consumers to use the same object for both. |
-| >`acquisitionInfo`| string    | Describes information regarding the acquisition from the DSIO Modality API. |
-| >>`binning`       | string    | The binning mode used to acquire the image. Enum: <ul><li>`Binned2x2` - Combines pixels for a smaller file size image at lower resolution.  When `binning` is set to `Binned2x2` the sensor combines 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an `Unbinned` image, but with lower resolution. <li>`Unbinned` - The operation of combining pixels to achieve smaller file images is not performed.</ul> _Please note that acquiring images in either "binned" or "unbinned" mode is not a feature available for all sensors. Choosing these modes for sensors that do not support them will be ignored by the API._ |
-| >`lutInfo`        | string      | The Url where the media resource can be downloaded       |
-| >>`gamma`         | number (double)     | Gamma value used in map |
-| >>`slope`         | number (double)     | Slope value used in map |
-| >>`offset`        | number (double)     | Offset value used in map |
-| >>`totalGrays`    | number (integer)    | Total number of gray values in original (unmapped) image   |
-| >>`minimumGray`   | number (integer)    | Minimum gray value in original (unmapped) image              |
-| >>`maximumGray`   | number (integer)    | Maximum gray value in original (unmapped) image              |
-| `modalitySession` | object              | Optional object that when present indicates that the resource belongs to a session created with the Modality API.   |
-| >`sessionId`      | string        | Id of modality session  |
-| >`imageId`        | string        | Id of the image acquired by modality      |
 
 Back to <a href="#Create-Image-Resource">Create Image Resource</a> or <a href="#Create-Modality-Resource">Create Modality Resource</a> or <a href="#Get-Image-Resource">Get Image Resource</a>
+
+### ImageInfo
+| Name             | Type        | Description                                   |
+| --------         | --------    | ---------------------------------------       |
+| `acquisitionInfo`| string    | Describes information regarding the acquisition from the DSIO Modality API. |
+| >`binning`       | string    | The binning mode used to acquire the image. Enum: <ul><li>`Binned2x2` - Combines pixels for a smaller file size image at lower resolution.  When `binning` is set to `Binned2x2` the sensor combines 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an `Unbinned` image, but with lower resolution. <li>`Unbinned` - The operation of combining pixels to achieve smaller file images is not performed.</ul> _Please note that acquiring images in either "binned" or "unbinned" mode is not a feature available for all sensors. Choosing these modes for sensors that do not support them will be ignored by the API._ |
+| `lutInfo`        | string      | The Url where the media resource can be downloaded       |
+| >`gamma`         | number (double)     | Gamma value used in map |
+| >`slope`         | number (double)     | Slope value used in map |
+| >`offset`        | number (double)     | Offset value used in map |
+| >`totalGrays`    | number (integer)    | Total number of gray values in original (unmapped) image   |
+| >`minimumGray`   | number (integer)    | Minimum gray value in original (unmapped) image              |
+| >`maximumGray`   | number (integer)    | Maximum gray value in original (unmapped) image              |
+
+Back to <a href="#Create-Image-Resource">Create Image Resource</a> or <a href="#Create-Modality-Resource">Create Modality Resource</a> or <a href="#Get-Image-Resource">Get Image Resource</a>
+
+### ModalitySession
+| Name             | Type        | Description                                   |
+| --------         | --------    | ---------------------------------------       |
+| `sessionId`      | string        | Id of modality session  |
+| `imageId`        | string        | Id of the image acquired by modality      |
+
+Back to <a href="#Create-Image-Resource">Create Image Resource</a> or <a href="#Create-Modality-Resource">Create Modality Resource</a> or <a href="#Get-Image-Resource">Get Image Resource</a>
+
+
