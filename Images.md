@@ -38,11 +38,11 @@ Response schema: application/json
 
 #### Body
 
-| Name               | Type        | Description                                |
-| --------           | --------    | --------------------                       |
-| `ImageResource`    | <a href="#ImageResource">(ImageResource)</a>             | Represents an image resource uploaded for processing.  |
-| >`imageInfo`       | object <a href="#ImageInfo">(ImageInfo)</a>              | Describes information about the image used to create an `ImageResource`. This information should be obtained directly from the corresponding `ImageInfo` object of the image acquired using the DSIO Modality API. Note that this object is a subset of the DSIO Modality API, thus allowing API consumers to use the same object for both. |
-| >`modalitySession` | object <a href="#ModalitySession">(ModalitySession)</a>  | Optional object that when present indicates that the resource belongs to a session created with the Modality API.   |
+| Name               | Description                                |
+| --------           | --------------------                       |
+| `ImageResource`    | Represents an <a href="#ImageResource">ImageResource</a> uploaded for processing.  |
+| >`imageInfo`       | Describes information about the image used to create an <a href="#ImageResource">ImageResource</a>. This information should be obtained directly from the corresponding <a href="#ImageInfo">ImageInfo</a> object of the image acquired using the DSIO Modality API. Note that this object is a subset of the DSIO Modality API, thus allowing API consumers to use the same object for both. |
+| >`modalitySession` | Optional <a href="#ModalitySession">object </a> that when present indicates that the resource belongs to a session created with the Modality API.   |
 
 #### Example
 
