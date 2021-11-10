@@ -320,7 +320,7 @@ The body of a successful response will contain binary data in the format defined
 
 
 ## Models
-For reference, complex objects are collected in this section. 
+To reduce the repetition of long descriptions in the documentation, complex objects are collected in this section. 
 
 ### ImageResource
 | Name             | Type        | Description                                   |
