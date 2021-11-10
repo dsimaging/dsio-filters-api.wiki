@@ -314,15 +314,17 @@ To reduce the repetition of long descriptions in the documentation, complex obje
 | `url`           | string      | The Url where the media resource can be downloaded       |
 | `createdOn`     | string      | Timestamp indicating when the resource was created     |
 | `expires`       | string      | Timestamp indicating when the resource will expire automatically and be deleted|
+| `imageInfo`     | object (<a href="#ImageInfo">ImageInfo</a>)      | Describes information about the image used to create an `ImageResource`. This information should be obtained directly from the corresponding `ImageInfo` object of the image acquired using the DSIO Modality API. Note that this object is a subset of the DSIO Modality API, thus allowing API consumers to use the same object for both. |
+| `modalitySession`| object (<a href="#ModalitySession">ModalitySession</a>)| Optional object that when present indicates that the resource belongs to a session created with the Modality API.|
 
 Back to <a href="#Create-Image-Resource">Create Image Resource</a> or <a href="#Create-Modality-Resource">Create Modality Resource</a> or <a href="#Get-Image-Resource">Get Image Resource</a>
 
 ### ImageInfo
 | Name             | Type        | Description                                   |
 | --------         | --------    | ---------------------------------------       |
-| `acquisitionInfo`| string    | Describes information regarding the acquisition from the DSIO Modality API. |
-| >`binning`       | string    | The binning mode used to acquire the image. Enum: <ul><li>`Binned2x2` - Combines pixels for a smaller file size image at lower resolution.  When `binning` is set to `Binned2x2` the sensor combines 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an `Unbinned` image, but with lower resolution. <li>`Unbinned` - The operation of combining pixels to achieve smaller file images is not performed.</ul> _Please note that acquiring images in either "binned" or "unbinned" mode is not a feature available for all sensors. Choosing these modes for sensors that do not support them will be ignored by the API._ |
-| `lutInfo`        | string      | The Url where the media resource can be downloaded       |
+| `acquisitionInfo`| object      | Describes information regarding the acquisition from the DSIO Modality API. |
+| >`binning`       | string      | The binning mode used to acquire the image. Enum: <ul><li>`Binned2x2` - Combines pixels for a smaller file size image at lower resolution.  When `binning` is set to `Binned2x2` the sensor combines 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an `Unbinned` image, but with lower resolution. <li>`Unbinned` - The operation of combining pixels to achieve smaller file images is not performed.</ul> _Please note that acquiring images in either "binned" or "unbinned" mode is not a feature available for all sensors. Choosing these modes for sensors that do not support them will be ignored by the API._ |
+| `lutInfo`        | object              | The Url where the media resource can be downloaded       |
 | >`gamma`         | number (double)     | Gamma value used in map |
 | >`slope`         | number (double)     | Slope value used in map |
 | >`offset`        | number (double)     | Offset value used in map |
