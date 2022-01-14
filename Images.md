@@ -6,7 +6,7 @@ This page is concerned with managing image resources for processing.
 POST/images
 ```
 
-This method creates a new image resource by uploading a 16-bit grayscale PNG image file. When filter operations are complete, the resource should be deleted with the `Delete Image Resource` API call. If the `Delete Image Resource` call is not used, the resource will be deleted automatically after the `expires` timestamp.
+This method creates a new image resource by uploading a 16-bit grayscale PNG image file and corresponding information about the image. The request must be formatted as a Multipart Form Data request with a body that includes both the image file and the JSON data describing the image. When filter operations are complete, the resource should be deleted with the `Delete Image Resource` API call. If the `Delete Image Resource` call is not used, the resource will be deleted automatically after the `expires` timestamp.
 
 ### Authorization
 
@@ -32,11 +32,12 @@ The following is an example of the body content for a multipart/form-data reques
 ```
 ----WebKitFormBoundary7MA4YWxkTrZu0gW
 Content-Disposition: form-data; name="imageInfo"
+Content-Type: application/json
 
 {"acquisitionInfo":{"binning":"Binned2X2"},"lutInfo":{"gamma":2.3,"slope":65535,"offset":0,"totalGrays":4096,"minimumGray":3085,"maximumGray":0}}
 ----WebKitFormBoundary7MA4YWxkTrZu0gW
 Content-Disposition: form-data; name="imageMedia"; filename="/C:/UnfilteredImage_1c577c7a-ab22-4cee-b03b-41ef69958dff.png"
-Content-Type: <Content-Type header here>
+Content-Type: image/png
 
 (data)
 ----WebKitFormBoundary7MA4YWxkTrZu0gW
