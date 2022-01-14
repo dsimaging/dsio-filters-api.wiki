@@ -19,13 +19,28 @@ No parameters
 ### Request
 Request body schema: multipart/form-data
 
-#### Body
+#### Body Parts
+The following parts must be included in the multipart/form-data request.
 
 | Field Name         | Content Type              | Description                                |
 | --------           | --------                  | --------------------                       |
-| `imageInfo`        | application/json          | Describes information about the image used to create an `ImageResource`. This information should be obtained directly from the corresponding `ImageInfo` object of the image acquired using the DSIO Modality API. Note that this object is a subset of the DSIO Modality API, thus allowing API consumers to use the same object for both. This json data must be formatted as a single line of text.                |
+| `imageInfo`        | application/json          | Contains an <a href="#ImageInfo">ImageInfo</a> object that describes information about the image used to create an <a href="#ImageResource">ImageResource</a>. This information should be obtained directly from the corresponding `ImageInfo` object of the image acquired using the DSIO Modality API. Note that this object is a subset of the DSIO Modality API, thus allowing API consumers to use the same object for both. This json data must be formatted as a single line of text.                |
 | `imageMedia`       | image/png                  | The media file to upload. This file must be a 16-bit PNG image in binary format.   |
 
+#### Example
+The following is an example of the body content for a multipart/form-data request:
+```
+----WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="imageInfo"
+
+{"acquisitionInfo":{"binning":"Binned2X2"},"lutInfo":{"gamma":2.3,"slope":65535,"offset":0,"totalGrays":4096,"minimumGray":3085,"maximumGray":0}}
+----WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="imageMedia"; filename="/C:/UnfilteredImage_1c577c7a-ab22-4cee-b03b-41ef69958dff.png"
+Content-Type: <Content-Type header here>
+
+(data)
+----WebKitFormBoundary7MA4YWxkTrZu0gW
+```
 ### Responses
 
 201 Image resource created
@@ -50,6 +65,7 @@ Response schema: application/json
 "mediaType": "image/png",
 "url": "https://example.com/images/160c98f9-d188-4118-94c4-697161fd5caf/file.png",
 "createdOn": "2021-05-03T14:56:00.000Z",
+"expires": "2021-05-03T22:56:00.000Z",
 "imageInfo": {
     "acquisitionInfo": {
       "binning": "Unbinned"
@@ -63,10 +79,7 @@ Response schema: application/json
       "maximumGray": 418
     }
   },
- "modalitySession": {
-    "sessionId": "451f7e06-5827-4c99-b6fb-b9c330ca922c",
-    "imageId": "39db323b-198d-4219-b79e-ca918cde5be5"
-  }
+ "modalitySession": null
 }
 ```
 
@@ -130,6 +143,7 @@ Response schema: application/json
 "mediaType": "image/png",
 "url": "https://example.com/images/160c98f9-d188-4118-94c4-697161fd5caf/file.png",
 "createdOn": "2021-05-03T14:56:00.000Z",
+"expires": "2021-05-03T22:56:00.000Z",
 "imageInfo": {
     "acquisitionInfo": {
       "binning": "Unbinned"
