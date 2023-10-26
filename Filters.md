@@ -46,7 +46,11 @@ The body of a successful response will contain binary data in the format defined
 POST/images/{id}/filters/select
 ```
 
-This method applies the Select Filter to the specified image resource and returns the filtered image. This filter is optimized for images acquired from Xios XG Select and Schick (CDR) Elite sensors.
+This method applies the Select Filter to the specified image resource and returns the filtered image. This filter is optimized for images acquired from Xios XG Select and Schick (CDR) Elite sensors. 
+ 
+>Images acquired from Xios XG Select and Schick (CDR) Elite sensors will have the _family_ property of `SensorInfo` populated with the value: **Select**.
+>
+>See [Use Cases](https://github.com/dsimaging/dsio-filters-api/wiki/Overview#use-cases) for more information.
 
 ### Authorization
 
@@ -100,6 +104,10 @@ POST/images/{id}/filters/supreme
 ```
 
 This method applies the Supreme Filter to the specified image resource and returns the filtered image. This filter is optimized for images acquired from Xios XG Supreme and Schick 33 sensors.
+
+>Images acquired from Xios XG Supreme and Schick 33 sensors will have the _family_ property of `SensorInfo` populated with the value: **Supreme**.
+>
+>See [Use Cases](https://github.com/dsimaging/dsio-filters-api/wiki/Overview#use-cases) for more information.
 
 ### Authorization
 
@@ -156,6 +164,10 @@ POST/images/{id}/filters/ae
 ```
 
 This method applies the AE Filter to the specified image resource and returns the filtered image. This filter is optimized for images acquired from Xios AE and Schick AE sensors.
+
+>Images acquired from Xios AE and Schick AE sensors will have the _family_ property of `SensorInfo` populated with the value: **Velocity**.
+>
+>See [Use Cases](https://github.com/dsimaging/dsio-filters-api/wiki/Overview#use-cases) for more information.
 
 ### Authorization
 
